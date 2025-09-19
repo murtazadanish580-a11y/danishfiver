@@ -1,0 +1,297 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    background: #222831;
+}
+
+.imag img{
+    margin-left: 60rem;
+    z-index: -1;
+    margin-top: -20rem;
+}
+
+.text {
+    margin-left: 60rem;
+    margin-top: 17rem;
+    display: flex;
+    font-size: 30px;
+    z-index: -1;
+}
+
+
+
+
+
+.main-pag {
+    margin-top: -25rem;
+    margin-left: 40px;
+    font-size: 30px;
+}
+nav {
+    background-color: #393E46;
+    backdrop-filter: blur(20px);
+    color: white;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+}
+
+.navopt {
+    display: flex;
+}
+ul li {
+    margin-left: 20px;
+    list-style: none;
+    transition: 0.3s;
+    font-size: 20px;
+    margin-left: 60px;
+
+}
+
+ul li a{
+    color: white;
+    text-decoration: none;
+}
+ul li a:hover {
+    color: aquamarine;
+}
+
+.card-start {
+    height: 400px;
+    width: 400px;
+    background-color: #393E46;
+    margin-top: 350px;
+    margin-left: 40px;
+    border-radius: 20px;
+    position: relative;
+    font-size: 37px;
+    border: 2px solid darkblue;
+    flex-wrap: wrap;
+
+}
+.card-start:hover {
+    border: 3px solid darkgreen;
+}
+
+.card-start h2 {
+    text-align: center;
+}
+
+.card-scand {
+    height: 400px;
+    width: 400px;
+    background-color: #393E46;
+    margin-top: -400px;
+    margin-left: 530px;
+    border-radius: 20px;
+    position: relative;
+    font-size: 37px;
+    border: 2px solid darkblue;
+    box-shadow: red;
+    flex-wrap: wrap;
+
+}
+.card-scand:hover {
+    border: 3px solid darkgreen;
+}
+
+.card-scand h2 {
+    text-align: center;
+}
+.card-three {
+    height: 400px;
+    width: 400px;
+    background-color: #393E46;
+    margin-top: -400px;
+    margin-left: 1000px;
+    border-radius: 20px;
+    position: relative;
+    border: 2px solid darkblue;
+    font-size: 37px;
+    flex-wrap: wrap;
+
+}
+
+.card-three:hover {
+    border: 3px solid darkgreen;
+}
+.card-three h2 {
+    text-align: center;
+}
+
+
+.skills {
+    height: 400px;
+    width: 400px;
+    background-color: #393E46;
+    margin-top: 120px;
+    margin-left: 40px;
+    border-radius: 20px;
+    position: relative;
+    font-size: 37px;
+    border: 2px solid darkblue;
+    flex-wrap: wrap;
+
+}
+
+.skills:hover {
+    border: 4px solid fuchsia;
+}
+.skills h4 {
+    text-align: center;
+}
+
+.skill-scand {
+    height: 400px;
+    width: 400px;
+    background-color: #393E46;
+    margin-top: -400px;
+    margin-left: 530px;
+    border-radius: 20px;
+    position: relative;
+    font-size: 37px;
+    border: 2px solid darkblue;
+    box-shadow: red;
+    text-align: center;
+    flex-wrap: wrap;
+
+    
+}
+
+.skill-scand:hover {
+    border: 4px solid fuchsia;
+}
+
+.skill-three {
+    height: 400px;
+    width: 400px;
+    background-color: #393E46;
+    margin-top: -400px;
+    margin-left: 1000px;
+    border-radius: 20px;
+    position: relative;
+    border: 2px solid darkblue;
+    font-size: 37px;
+    flex-wrap: wrap;
+
+}
+
+.skill-three:hover {
+    border: 4px solid fuchsia;
+}
+
+.last-card {
+    height: 400px;
+    width: 700px;
+    background-color: #393E46;
+    margin-top: 200px;
+    margin-left: 400px;
+    border-radius: 20px;
+    position: relative;
+    border: 2px solid darkblue;
+    font-size: 37px;
+    text-align: center;
+    z-index: 1;
+    flex-wrap: wrap;
+
+}
+
+.des {
+    height: 500px;
+    width: 1432px;
+    background-color: #393E46;
+    margin-top: -200px;
+    border-radius: 20px;
+    position: relative;
+    border: 2px solid darkblue;
+    flex-wrap: wrap;
+}
+.para {
+    margin-top: 300px;
+    margin-left: 20px;
+    font-size: 30px;
+}
+
+.animat {
+    font-size: 34px;
+    min-width: 280px;
+    display: flex;
+    margin-left: 37px;
+    margin-top: 20px;
+}
+
+.animat span {
+    position: relative;
+}
+
+.animat span::before {
+    content: "Web Develper";
+    color: #b74b4b;
+    animation: words 20s infinite;
+}
+
+.animat span::after {
+    content: "";
+    position: absolute;
+    width: calc(100%+8px);
+    height: 100%;
+    background-color: #2f3542;
+    border-left: 2px solid #ff7f50;
+    right: -8px;
+    animation: cursor 0.8s infinite,
+    typing 20s steps(14) infinite;
+}
+
+@keyframes cursor {
+    to {
+        border-left: 3px solid #b74b4b;
+    }
+}
+
+@keyframes words {
+    0%,20% {
+        content: "Web Develper";
+    }
+    21%,40% {
+        content: "Freelancer";
+    }
+    41%,60% {
+        content: "Ethical Hacker";
+    }
+    61%,80%{
+        content: "basic IT doplma Holder";
+    }
+    81%,100% {
+        content: "Graphic Desginer";
+    }
+}
+
+@keyframes typing {
+    10%,15%,30%,35%,50%,55%,70%,75%,90%,95%{
+        width: 0;
+    }
+    5%,20%,25%,40%,45%,60%,65%,80%,85%{
+        width: calc(100%+8px);
+    }
+}
+
+.logo {
+    font-size: 40px;
+    color: rgb(0, 0, 0);
+    transition: 0.3s;
+    float: right;
+    margin-top: -40px;
+    margin-right: 60px;
+    gap: 30px;
+}
+.logo:hover {
+    color: red;
+}
+
+
